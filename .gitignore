@@ -1,14 +1,18 @@
 # Konfigurasi lokal
+# Abaikan file konfigurasi asli serta variasi seperti .env.local.
 .env
 .env.*
+# Tanda ! mengizinkan template ini di-commit meskipun cocok dengan pola .env.*.
 !.env.example
 
 # Virtual environment Python
+# Dependensi lokal dapat dibuat ulang; tidak perlu ikut masuk repositori.
 .venv/
 venv/
 env/
 
 # Cache Python
+# File hasil kompilasi dan cache alat pemeriksaan kode dibuat otomatis.
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -16,12 +20,14 @@ __pycache__/
 .ruff_cache/
 
 # Log dan hasil pengujian
+# Awalan / membatasi folder/file hasil ini pada direktori utama proyek.
 *.log
 /results/
 /reports/
 /summary.json
 
 # File sementara editor dan sistem operasi
+# Abaikan file cadangan editor dan metadata tampilan folder.
 *.swp
 *.swo
 *~
