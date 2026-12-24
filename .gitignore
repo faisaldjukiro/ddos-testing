@@ -1,0 +1,29 @@
+# Konfigurasi lokal
+.env
+.env.*
+!.env.example
+
+# Virtual environment Python
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Log dan hasil pengujian
+*.log
+/results/
+/reports/
+/summary.json
+
+# File sementara editor dan sistem operasi
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
